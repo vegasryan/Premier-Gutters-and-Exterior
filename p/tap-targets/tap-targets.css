@@ -1,0 +1,17 @@
+.ec-reach a, .fw-legal a, .ofk-val a.ofk-a, .hx-facts a, .ec-home a.arrow-link { position: relative; }
+.ec-reach a::after, .fw-legal a::after, .ofk-val a.ofk-a::after, .hx-facts a::after, .ec-home a.arrow-link::after {
+content: ""; position: absolute; left: 0; right: 0; }
+.ofk-val a.ofk-a::after, .ec-home a.arrow-link::after { top: 50%; height: max(100%, 44px); transform: translateY(-50%); }
+.ec-reach a::after { top: -4.8px; bottom: -4.8px; }
+.ec-reach a:first-child::after { top: -14.2px; }
+.ec-reach a:last-child::after { bottom: -14.2px; }
+.hx-facts a::after { top: -3px; bottom: -3px; }
+.hx-facts > a:first-child::after { top: -17px; }
+.hx-facts a[href^="mailto:"]::after { bottom: -17px; }
+.fw-legal a::after { top: -3.5px; bottom: -3.5px; }
+a[href^="tel:"] { white-space: nowrap; }
+.g-chip-mg { position: relative; }
+.g-chip-mg::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: max(100%, 44px); transform: translateY(-50%); }
+.ft-col li a { position: relative; }
+.ft-col li a::after { content: ""; position: absolute; left: 0; right: 0; top: -7px; bottom: -7px; }
+.ec .ec-form :is(.field input, .select select) { height: 44px; min-height: 44px; }

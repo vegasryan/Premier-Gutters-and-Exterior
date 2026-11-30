@@ -103,5 +103,5 @@ transition: -webkit-mask-position .635s cubic-bezier(.37, 0, .63, 1), mask-posit
 #box-gutters-replacing .wd-track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: -8px; padding-inline: 8px; overflow: visible;
 cursor: auto; -webkit-user-select: auto; user-select: auto; }
 #box-gutters-replacing .wd-card { flex: none; }
-#box-gutters-replacing .wd-card { aspect-ratio: auto; height: calc((100cqw - 3 * var(--wd-gap)) / 4 * 14 / 11); }
+#box-gutters-replacing .wd-card { aspect-ratio: auto; height: max(calc((100cqw - 3 * var(--wd-gap)) / 4 * 14 / 11), 399px); }
 }

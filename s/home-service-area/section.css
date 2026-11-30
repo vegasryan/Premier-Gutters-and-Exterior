@@ -78,3 +78,4 @@ transition: -webkit-mask-position .635s cubic-bezier(.37, 0, .63, 1), mask-posit
 @media (max-width: 900px) { .saf-words > .label { order: 0; justify-self: start; } }
 @media (min-width: 901px) { .saf-pic { margin-top: -30.7692%; } }
 @media (max-width: 900px) { .saf-pic { margin-top: calc(20px - (30.7692% - var(--z, .7) * 23.7692%)); } }
+@media (min-width: 761px) and (max-width: 900px) { .saf-pic .saf-photo { aspect-ratio: 4 / 3; } }
