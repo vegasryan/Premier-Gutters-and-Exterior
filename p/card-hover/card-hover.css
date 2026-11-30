@@ -1,0 +1,30 @@
+main :is(.wd-ur, .srrx-ur) {
+--ar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='6 6 12 12' fill='none' stroke='%23000' stroke-width='1.46' stroke-linecap='butt' stroke-linejoin='miter'%3E%3Cpath d='M7 7h10v10M7 17 17 7'/%3E%3C/svg%3E");
+-webkit-mask: var(--ar) 0 0 / var(--a) var(--a) no-repeat, var(--ar) calc(-1 * var(--a)) var(--a) / var(--a) var(--a) no-repeat;
+mask: var(--ar) 0 0 / var(--a) var(--a) no-repeat, var(--ar) calc(-1 * var(--a)) var(--a) / var(--a) var(--a) no-repeat; }
+@media (hover: hover) {
+main .wd-card:hover { transform: none; box-shadow: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+main :is(.wd-card, .srrx-card) { transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .35s cubic-bezier(.2, .8, .2, 1); }
+main :is(.wd-card, .srrx-card) img { transition: transform .35s cubic-bezier(.2, .8, .2, 1); }
+main :is(.wd-ur, .srrx-ur) { transition: -webkit-mask-position .35s cubic-bezier(.2, .8, .2, 1), mask-position .35s cubic-bezier(.2, .8, .2, 1); }
+main :is(.wd-card, .srrx-card):has(a:focus-visible) {
+transform: translateY(-1px); box-shadow: 0 6px 14px -8px rgb(var(--shadow) / .3); transition-duration: .45s; }
+main :is(.wd-card, .srrx-card):has(a:focus-visible) img { transform: scale(1.03); transition-duration: .45s; }
+main :is(.wd-card, .srrx-card):has(a:focus-visible) :is(.wd-ur, .srrx-ur) {
+-webkit-mask-position: var(--a) calc(-1 * var(--a)), 0 0; mask-position: var(--a) calc(-1 * var(--a)), 0 0; transition-duration: .45s; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+main :is(.wd-card, .srrx-card):hover {
+transform: translateY(-1px); box-shadow: 0 6px 14px -8px rgb(var(--shadow) / .3); transition-duration: .45s; }
+main :is(.wd-card, .srrx-card):hover img { transform: scale(1.03); transition-duration: .45s; }
+main :is(.wd-card, .srrx-card):hover :is(.wd-ur, .srrx-ur) {
+-webkit-mask-position: var(--a) calc(-1 * var(--a)), 0 0; mask-position: var(--a) calc(-1 * var(--a)), 0 0; transition-duration: .45s; }
+}
+@media (prefers-reduced-motion: no-preference) {
+main .mgr-step .mgr-ph img { transition: transform .35s cubic-bezier(.2, .8, .2, 1); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+main .mgr-step:hover .mgr-ph img { transform: scale(1.03); transition-duration: .45s; }
+}

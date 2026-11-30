@@ -42,6 +42,8 @@ from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 PATTERN = re.compile(r'(<(b|strong)>)?\d\.\d(</(?:b|strong)>)? from \d+ Google reviews')
+# the redesign's glass chip (v3, 29 Nov 2026): <b class="g-chip-mg__score">5.0</b><span class="g-chip-mg__vh"> out of 5</span> from 41 Google reviews
+CHIP = re.compile(r'(<b class="g-chip-mg__score">)\d\.\d(</b><span class="g-chip-mg__vh"> out of 5</span> from )\d+( Google reviews)')
 TEXT_SUFFIXES = {'.html', '.txt', '.xml', '.json'}
 SKIP_DIRS = {'.git', '.github', 'node_modules'}
 MAX_DROP = 3   # a fall of more than this many reviews in a day is more likely an API fault than real; the job fails and GitHub emails Vegas
@@ -78,7 +80,8 @@ def stamp(site, count, rating):
             continue
         text = p.read_text(encoding='utf-8')
         new, n = PATTERN.subn(repl, text)
-        found += n
+        new, k = CHIP.subn(lambda m: f'{m.group(1)}{rating}{m.group(2)}{count}{m.group(3)}', new)
+        found += n + k
         if new != text:
             p.write_text(new, encoding='utf-8')
             changed += 1

@@ -1,0 +1,3 @@
+@media (max-width: 760px) {
+main :is(.wd-head, .rw-head, .wsg-head, .hiw-head, .srrx-head) { border-bottom: 0 !important; padding-bottom: 8px !important; }
+}

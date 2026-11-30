@@ -9,7 +9,7 @@ unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+
 :root {
 --nav: #FFFFFF;
 --surface: #FFFFFF;
---page: #EEF2F7;
+--page: #F8FAFC;
 --band: #E1E8F2;
 --field-bg: #F8FAFC;
 --line: #CDD7E5;
@@ -90,6 +90,13 @@ background: var(--heading); color: #FFFFFF; line-height: 1; margin-bottom: var(-
 main section.sec--dark:not([id$="-hero"]) .label:not(.hs-card .label),
 main section:not([id$="-hero"]) .sec--dark .label:not(.hs-card .label) { background: #FFFFFF; color: var(--heading); }
 @media (max-width: 760px) { :root { --tag-gap: 16px; } }
+@media (min-width: 992px) {
+main :is(.wd-head, .hav-head, .rr3-head, .hwa-info, .rw-head) { align-items: start; --split-lift: calc(9.17px - var(--h2) / 6); }
+main :is(.wd-head, .hav-head, .rr3-head) > .sec-lede, main .hwa-info > .hwa-intro { margin-top: calc(-1 * var(--split-lift)); }
+main :is(.wd-head, .hav-head, .rr3-head):has(.label) > .sec-lede,
+main .hwa-info:has(.label) > .hwa-intro { margin-top: calc(30px + var(--tag-gap, 22px) - var(--split-lift)); }
+main .rw-head .sec-lede { grid-row: 2; align-self: start; margin-top: calc(-1 * var(--split-lift)); }
+}
 section[id$="-hero"] { --heading: #181E2C; --label: #181E2C; --link-text: #181E2C; }
 .i { width: 1em; height: 1em; fill: currentColor; flex: none; }
 .skip { position: absolute; left: -9999px; }

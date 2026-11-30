@@ -1,0 +1,2 @@
+main :is(.sec-lede, .pc-line) :is(.wl-ar, .saf-ar, .wsg-ar, .pc-wl-ar) { display: none !important; }
+main :is(.sec-lede, .pc-line) a:has(:is(.wl-ar, .saf-ar, .wsg-ar, .pc-wl-ar)) { color: var(--logo-blue, #001768) !important; }

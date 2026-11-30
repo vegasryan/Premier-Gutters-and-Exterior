@@ -1,0 +1,138 @@
+#fascia-and-soffit-reviews { --rv-bg: var(--denim, #DFE7F4); --rv-bg-2: var(--denim-foot, #C0D0EE); --rv-star: var(--focus, #3951A5); --rv-in: 24px; }
+.rv64-panel { margin-inline: var(--edge); padding: clamp(68px, 8.889vw, 128px) var(--rv-in) clamp(76px, 6.667vw, 96px);
+border-radius: 20px; background: linear-gradient(180deg, var(--rv-bg) 0%, var(--rv-bg) 34%, var(--rv-bg-2) 100%); }
+.rv64 .hr-head { display: grid; justify-items: center; text-align: center; }
+.rv64 .hr-head .sec-lede { margin-inline: auto; }
+.rv64 .hr-chip { margin-bottom: var(--tag-gap, 22px); }
+.rv64-row { margin-top: clamp(64px, 5.556vw, 80px); outline: none; }
+.rv64-row:focus-visible { box-shadow: 0 0 0 3px var(--focus); border-radius: 24px; }
+.rv64-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.rv64-card { display: flex; }
+.rv64-review { flex: 1; display: flex; flex-direction: column; align-items: center; margin: 0; padding: 48px 32px 40px;
+border-radius: 24px; background: #FFFFFF; text-align: center; }
+.rv64-review .stars { gap: 0; margin-bottom: 12px; color: var(--rv-star); }
+.rv64-review .stars .i { width: 28px; height: 28px; }
+.rv64-title { margin: 0 0 8px; font-size: var(--h3); line-height: 1.25; color: var(--heading); }
+.rv64-review blockquote { margin: 0; }
+.rv64-review blockquote p { margin: 0; font-size: var(--lede); line-height: 1.5; color: var(--ink); text-wrap: pretty; }
+.rv64-foot { margin: 32px 0; font-size: var(--ui); line-height: 1.35; }
+.rv64-name { font-style: normal; font-weight: 700; color: var(--heading); }
+.rv64-src { color: var(--muted); }
+.rv64-nw { white-space: nowrap; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+.rv64-review { transition: box-shadow .25s var(--ease); }
+.rv64-review:hover { box-shadow: 0 18px 32px -14px rgb(var(--shadow) / .22); }
+}
+.rv64 .hr-all { margin: 48px 0 0; text-align: center; }
+@media (max-width: 1059px) {
+.rv64-row { margin-inline: calc(-1 * var(--rv-in)); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+scroll-padding-inline: var(--rv-in); scrollbar-width: none; }
+.rv64-row::-webkit-scrollbar { display: none; }
+.rv64-row.is-drag { scroll-snap-type: none; cursor: grabbing; user-select: none; }
+.rv64-cards { display: flex; width: max-content; padding: 0 var(--rv-in) 32px; }
+.rv64-card { flex: none; width: 340px; scroll-snap-align: start; }
+.rv64 .hr-all { margin-top: 16px; }
+}
+@media (max-width: 760px) {
+#fascia-and-soffit-reviews { --rv-in: var(--edge); }
+.rv64-panel { margin-inline: 0; }
+.rv64-card { width: min(294px, 100vw - var(--edge) - 76px); }
+.rv64-review blockquote p { font-size: 17px; line-height: 1.6; }
+.rv64-foot { margin: 16px 0; }
+.rv64-cards { padding-bottom: 0; }
+.rv64 .hr-all { margin-top: 40px; }
+}
+@media (forced-colors: active) { .rv64-review { border: 1px solid CanvasText; } }
+.rv64-panel { margin-inline: max(var(--hero-in, 12px), (100% - 1680px) / 2); }
+@media (max-width: 760px) {
+#fascia-and-soffit-reviews { --rv-in: calc(var(--edge) - var(--hero-in, 8px)); }
+.rv64-panel { margin-inline: var(--hero-in, 8px); }
+}
+#fascia-and-soffit-reviews .rv64-title { --head-w: 500; }
+#fascia-and-soffit-reviews { --rv-gap: 16px; --rv-pad: var(--rv-in); }
+#fascia-and-soffit-reviews .rv64-row { margin-inline: calc(-1 * var(--rv-in)); overflow: visible; scroll-snap-type: none; }
+#fascia-and-soffit-reviews .rv64-row:focus-visible { box-shadow: inset 0 0 0 3px var(--focus); border-radius: 0; }
+#fascia-and-soffit-reviews .rv-track { gap: 0; padding: 0 0 36px; }
+#fascia-and-soffit-reviews .rv64-card { flex: none; width: max(340px, calc((min(100vw, 1704px) - 2 * var(--hero-in, 12px) - 2 * var(--rv-in) - 32px) / 3)); }
+#fascia-and-soffit-reviews .hr-all { margin-top: 12px; }
+@media (max-width: 760px) {
+#fascia-and-soffit-reviews .rv64-card { width: min(294px, 100vw - var(--edge) - 76px); }
+#fascia-and-soffit-reviews .rv-track { padding: 0 var(--rv-pad); }
+#fascia-and-soffit-reviews .hr-all { margin-top: 40px; }
+}
+#fascia-and-soffit-reviews .rv64-panel { margin-inline: 0; }
+@media (max-width: 760px) { #fascia-and-soffit-reviews { --rv-in: var(--edge); } }
+[data-revolve="drift"] .rv-lane { overflow-x: auto; overscroll-behavior-x: contain; }
+[data-revolve="drift"] .rv-track { display: flex; width: max-content; margin: 0; padding: 0; list-style: none; }
+[data-revolve="drift"] .rv-track > * { flex: none; margin-right: var(--rv-gap, 20px); }
+[data-revolve="drift"][data-rv-on]:not(.rv-still) .rv-lane { overflow: hidden; }
+[data-revolve="drift"][data-rv-on]:not(.rv-still) .rv-track { will-change: transform;
+animation: rv-left var(--rv-dur, 60s) linear infinite; }
+[data-revolve="drift"][data-rv-on]:not(.rv-still) .rv-track[data-dir="right"] { animation-name: rv-right; }
+@keyframes rv-left  { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(calc(-1 * var(--rv-len, 0px)), 0, 0); } }
+@keyframes rv-right { from { transform: translate3d(calc(-1 * var(--rv-len, 0px)), 0, 0); } to { transform: translate3d(0, 0, 0); } }
+[data-revolve="drift"][data-rv-on]:not(.rv-still).rv-paused .rv-track { animation-play-state: paused; }
+[data-revolve="drift"].rv-still .rv-lane { scroll-snap-type: x proximity; }
+[data-revolve="drift"].rv-still .rv-track > * { scroll-snap-align: start; }
+@media (prefers-reduced-motion: reduce) {
+[data-revolve="drift"] .rv-track { animation: none !important; }
+}
+[data-revolve="drift"].rv-swipe .rv-lane { scroll-snap-type: x mandatory; scroll-padding-inline: var(--rv-pad, 0px);
+scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+[data-revolve="drift"].rv-swipe .rv-lane::-webkit-scrollbar { display: none; }
+[data-revolve="drift"].rv-swipe .rv-track { padding-inline: var(--rv-pad, 0px); }
+[data-revolve="drift"].rv-swipe .rv-track > :last-child { margin-right: 0; }
+[data-revolve="drift"].rv-swipe.rv-drag .rv-lane { scroll-snap-type: none; cursor: grabbing; user-select: none; }
+#fascia-and-soffit-reviews .rv64-review { position: relative; isolation: isolate; align-items: flex-start; text-align: left;
+background: linear-gradient(180deg, #FFFFFF 45%, color-mix(in srgb, var(--heading) 4%, #FFFFFF) 100%);
+box-shadow: inset 0 -3px 0 color-mix(in srgb, var(--heading) 6%, transparent), 0 1px 1px color-mix(in srgb, var(--heading) 10%, transparent),
+0 14px 26px -14px rgb(var(--shadow) / .28); }
+#fascia-and-soffit-reviews .rv64-review > * { position: relative; z-index: 1; }
+#fascia-and-soffit-reviews .rv64-review::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; border-radius: inherit;
+padding: 1px; background: linear-gradient(to bottom, color-mix(in srgb, var(--heading) 7%, transparent), color-mix(in srgb, var(--heading) 11%, transparent) 60%,
+color-mix(in srgb, var(--heading) 18%, transparent));
+-webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+#fascia-and-soffit-reviews .rv64-review .stars { margin-left: -2.3px; }
+#fascia-and-soffit-reviews .rv64-review blockquote { margin-bottom: 28px; }
+#fascia-and-soffit-reviews .rv64-foot { align-self: stretch; margin: auto 0 0; padding-top: 20px; border-top: 1px solid var(--line); }
+@media (forced-colors: active) { #fascia-and-soffit-reviews .rv64-review::after { display: none; } }
+#fascia-and-soffit-reviews .rv64-row { margin-top: calc(clamp(64px, 5.556vw, 80px) - 8px); }
+#fascia-and-soffit-reviews .rv-track { padding-top: 8px; }
+@media (hover: hover) {
+#fascia-and-soffit-reviews [data-revolve="drift"][data-rv-on]:not(.rv-still) .rv-lane:hover .rv-track { animation-play-state: paused; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+#fascia-and-soffit-reviews .rv64-review { transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+#fascia-and-soffit-reviews .rv64-review:hover { transform: translateY(-3px); box-shadow: inset 0 -3px 0 color-mix(in srgb, var(--heading) 6%, transparent),
+0 1px 1px color-mix(in srgb, var(--heading) 10%, transparent), 0 18px 30px -14px rgb(var(--shadow) / .30), 0 2px 20px color-mix(in srgb, var(--heading) 12%, transparent); }
+}
+@media (max-width: 760px) {
+#fascia-and-soffit-reviews .rv64-row { margin-top: clamp(64px, 5.556vw, 80px); }
+#fascia-and-soffit-reviews .rv-track { padding: 0 var(--rv-pad) 28px; }
+#fascia-and-soffit-reviews .hr-all { margin-top: 12px; }
+}
+#fascia-and-soffit-reviews { --rv-bg-2: var(--denim-foot, #A8BBDF); }
+#fascia-and-soffit-reviews .rv64-panel, #fascia-and-soffit-reviews .rv64-review { border-radius: 12px; }
+#fascia-and-soffit-reviews .rv64-rail { display: none; }
+@media (max-width: 760px) {
+#fascia-and-soffit-reviews .rv64-rail { display: block; position: relative; height: 3px; margin: -10px 0 0; border-radius: 3px; overflow: hidden;
+background: color-mix(in srgb, var(--heading) 14%, transparent); }
+#fascia-and-soffit-reviews .rv64-rail > span { position: absolute; top: 0; bottom: 0; left: 0; width: 30%; border-radius: inherit; background: var(--heading); }
+#fascia-and-soffit-reviews .hr-all { margin-top: 28px; }
+}
+@media (min-width: 761px) {
+#fascia-and-soffit-reviews .rv64-panel { padding-bottom: calc(clamp(76px, 6.667vw, 96px) - 36px); }
+}
+@media (min-width: 761px) {
+#fascia-and-soffit-reviews .rv64-panel { padding-bottom: calc(clamp(68px, 8.889vw, 128px) - 36px); }
+}
+@media (max-width: 331px) { #fascia-and-soffit-reviews .rv64-review { min-height: 542px; } }
+@media (min-width: 332px) and (max-width: 345px) { #fascia-and-soffit-reviews .rv64-review { min-height: 514px; } }
+@media (min-width: 346px) and (max-width: 362px) { #fascia-and-soffit-reviews .rv64-review { min-height: 487px; } }
+@media (min-width: 363px) and (max-width: 369px) { #fascia-and-soffit-reviews .rv64-review { min-height: 466px; } }
+@media (min-width: 370px) and (max-width: 373px) { #fascia-and-soffit-reviews .rv64-review { min-height: 460px; } }
+@media (min-width: 374px) and (max-width: 389px) { #fascia-and-soffit-reviews .rv64-review { min-height: 438px; } }
+@media (min-width: 390px) and (max-width: 760px) { #fascia-and-soffit-reviews .rv64-review { min-height: 426px; } }
+@media (min-width: 761px) and (max-width: 1217px) { #fascia-and-soffit-reviews .rv64-review { min-height: 421px; } }
+@media (min-width: 1218px) and (max-width: 1411px) { #fascia-and-soffit-reviews .rv64-review { min-height: 391px; } }
+@media (min-width: 1412px) { #fascia-and-soffit-reviews .rv64-review { min-height: 361px; } }

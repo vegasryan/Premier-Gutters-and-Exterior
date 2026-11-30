@@ -38,3 +38,56 @@ cursor: grab; }
 .mo-b, .mo-c { width: calc(var(--rw-h) * 320 / 246); }
 .mo-d, .mo-e, .mo-f { width: calc(var(--rw-h) * 320 / 500); }
 }
+#home-recent-work :is(.mo-g, .mo-h, .mo-i) { display: none; }
+@media (min-width: 761px) {
+#home-recent-work.rw--collage .rw-in { container-type: inline-size; }
+#home-recent-work.rw--collage .rw-mo { display: grid; grid-template-columns: repeat(24, minmax(0, 1fr));
+grid-template-rows: none; grid-auto-rows: calc((100cqi - 138px) / 24 * 9 / 13); gap: 6px; }
+#home-recent-work.rw--collage .rw-fig { aspect-ratio: auto; }
+#home-recent-work.rw--collage :is(.mo-e, .mo-f, .mo-g, .mo-h) { display: block; }
+#home-recent-work.rw--collage .rw-fig,
+#home-recent-work.rw--collage .rw-fig img { transition: none; transform: none; box-shadow: none; }
+}
+@media (min-width: 992px) {
+main #home-recent-work .rw-head { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+main #home-recent-work .rw-head > .sec-lede { grid-column: 1; grid-row: 3; align-self: start; margin: 14px 0 0; max-width: 30em; }
+}
+@media (min-width: 761px) {
+#home-recent-work.rw--oN2 .mo-a { display: block; }
+#home-recent-work.rw--oN2 .mo-b { display: block; }
+#home-recent-work.rw--oN2 .mo-c { display: block; }
+#home-recent-work.rw--oN2 .mo-d { display: none; }
+#home-recent-work.rw--oN2 .mo-e { display: block; }
+#home-recent-work.rw--oN2 .mo-f { display: block; }
+#home-recent-work.rw--oN2 .mo-g { display: block; }
+#home-recent-work.rw--oN2 .mo-h { display: block; }
+#home-recent-work.rw--oN2 .mo-i { display: block; }
+#home-recent-work.rw--oN2 .mo-h { grid-area: 1 / 1 / 11 / 10; } #home-recent-work.rw--oN2 .mo-h img { object-position: 100% 50%; }
+#home-recent-work.rw--oN2 .mo-g { grid-area: 1 / 10 / 5 / 20; } #home-recent-work.rw--oN2 .mo-g img { object-position: 50% 15.9%; }
+#home-recent-work.rw--oN2 .mo-f { grid-area: 1 / 20 / 13 / 25; } #home-recent-work.rw--oN2 .mo-f img { object-position: 50% 50%; }
+#home-recent-work.rw--oN2 .mo-c { grid-area: 5 / 10 / 11 / 15; } #home-recent-work.rw--oN2 .mo-c img { object-position: 50% 15.8%; }
+#home-recent-work.rw--oN2 .mo-e { grid-area: 5 / 15 / 13 / 20; } #home-recent-work.rw--oN2 .mo-e img { object-position: 50% 65.9%; }
+#home-recent-work.rw--oN2 .mo-b { grid-area: 11 / 1 / 18 / 7; } #home-recent-work.rw--oN2 .mo-b img { object-position: 50% 13.1%; }
+#home-recent-work.rw--oN2 .mo-a { grid-area: 11 / 7 / 18 / 15; } #home-recent-work.rw--oN2 .mo-a img { object-position: 0% 50%; }
+#home-recent-work.rw--oN2 .mo-i { grid-area: 13 / 15 / 18 / 25; } #home-recent-work.rw--oN2 .mo-i img { object-position: 50% 50%; }
+}
+@media (max-width: 760px) {
+#home-recent-work.rw--collage.rw--mfive .rw-in { container-type: inline-size; }
+#home-recent-work.rw--collage.rw--mfive .rw-mo { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: calc((100cqi - 66px) / 12 * 9 / 13); gap: 6px; align-items: stretch;
+margin: 0; padding: 0; overflow: visible; cursor: auto; scroll-snap-type: none; }
+#home-recent-work.rw--collage.rw--mfive .rw-fig { width: auto; height: auto; order: 0; }
+#home-recent-work.rw--collage.rw--mfive .mo-a { display: block; }
+#home-recent-work.rw--collage.rw--mfive .mo-b { display: none; }
+#home-recent-work.rw--collage.rw--mfive .mo-c { display: none; }
+#home-recent-work.rw--collage.rw--mfive .mo-d { display: none; }
+#home-recent-work.rw--collage.rw--mfive .mo-e { display: block; }
+#home-recent-work.rw--collage.rw--mfive .mo-f { display: block; }
+#home-recent-work.rw--collage.rw--mfive .mo-g { display: none; }
+#home-recent-work.rw--collage.rw--mfive .mo-h { display: block; }
+#home-recent-work.rw--collage.rw--mfive .mo-i { display: block; }
+#home-recent-work.rw--collage.rw--mfive .mo-a { grid-area: 1 / 1 / 11 / 13; } #home-recent-work.rw--collage.rw--mfive .mo-a img { object-position: 0% 50%; }
+#home-recent-work.rw--collage.rw--mfive .mo-e { grid-area: 11 / 1 / 20 / 7; } #home-recent-work.rw--collage.rw--mfive .mo-e img { object-position: 50% 63.5%; }
+#home-recent-work.rw--collage.rw--mfive .mo-f { grid-area: 11 / 7 / 27 / 13; } #home-recent-work.rw--collage.rw--mfive .mo-f img { object-position: 50% 50%; }
+#home-recent-work.rw--collage.rw--mfive .mo-h { grid-area: 20 / 1 / 27 / 7; } #home-recent-work.rw--collage.rw--mfive .mo-h img { object-position: 84.7% 50%; }
+#home-recent-work.rw--collage.rw--mfive .mo-i { grid-area: 27 / 1 / 34 / 13; } #home-recent-work.rw--collage.rw--mfive .mo-i img { object-position: 50% 50%; }
+}

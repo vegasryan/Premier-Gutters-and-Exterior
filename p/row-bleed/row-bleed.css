@@ -1,0 +1,2 @@
+main .wd-track { margin-left: calc(-1 * var(--edge)) !important; padding-left: var(--edge) !important; scroll-padding-left: var(--edge) !important; }
+main .pc-row { margin-left: calc(-1 * var(--edge)) !important; padding-left: var(--edge) !important; scroll-padding-left: var(--edge) !important; }

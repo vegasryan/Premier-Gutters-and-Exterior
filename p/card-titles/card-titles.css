@@ -1,0 +1,1 @@
+main :is(.wd-card h3, .pc-card .pc-name, .rv64-review .rv64-title, .mgr-step .mgr-t) { --head-w: var(--w-head-500, 500); }

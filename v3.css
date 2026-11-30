@@ -1,0 +1,9 @@
+main > section.draft:first-of-type {
+margin: var(--hero-in, 12px) var(--hero-in, 12px) 0;
+border-radius: var(--r-panel, 12px);
+background: var(--band);
+padding-top: calc(var(--nav-clear, 92px) + clamp(32px, 5vw, 64px));
+padding-bottom: clamp(40px, 6vw, 80px);
+}
+main > section.draft:first-of-type .draft-body { max-width: 880px; }
+[data-view="spec"] section.draft { outline: 1px dashed var(--line); outline-offset: -1px; }

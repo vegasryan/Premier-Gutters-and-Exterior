@@ -1,0 +1,11 @@
+:root { --sky: 96px; }
+.sh { padding-top: var(--hero-in); }
+.sh-panel { height: max(calc(560px + var(--sky)), min(calc(100svh - 2 * var(--hero-in)), calc((min(100vw, 1704px) - 24px) * 2 / 3 + var(--sky)))); }
+.sh-stage { top: var(--sky); }
+#gutter-installation-hero .sh-panel { background: var(--dark-2) url(img/sky-gutter-installation-d.webp) top / 100% var(--sky) no-repeat; }
+@media (max-width: 760px) {
+:root { --sky: 68px; }
+.sh-panel { height: auto; }
+.sh-copy { padding-top: var(--sky); }
+#gutter-installation-hero .sh-panel { background-image: url(img/sky-gutter-installation-p.webp); }
+}
