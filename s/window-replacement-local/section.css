@@ -29,3 +29,9 @@ text-decoration-skip-ink: none; white-space: nowrap; }
 .ofk-words { padding-right: 0; }
 .ofk-rows { margin-top: 40px; }
 }
+.ofk-photo { overflow: visible; background: none; }
+.ofk-card { position: absolute; inset: 0; overflow: hidden; border-radius: var(--r-panel, 12px); background: var(--line, #CDD7E5); }
+.ofk-photo .ofk-card img { inset: 0 auto auto 0; width: 100%; height: auto; max-width: none; object-fit: fill; transform: translateY(-6.7442%); }
+.ofk-photo .ofk-pop { position: absolute; inset: 0 auto auto 0; width: 100%; height: auto; max-width: none; object-fit: fill;
+margin-top: -7.967%; pointer-events: none; z-index: 2; }
+@media (max-width: 900px) { .ofk-photo::before { padding-top: 109.6154%; } }
