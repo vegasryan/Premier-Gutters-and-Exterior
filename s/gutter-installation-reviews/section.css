@@ -126,13 +126,32 @@ background: color-mix(in srgb, var(--heading) 14%, transparent); }
 @media (min-width: 761px) {
 #gutter-installation-reviews .rv64-panel { padding-bottom: calc(clamp(68px, 8.889vw, 128px) - 36px); }
 }
-@media (max-width: 331px) { #gutter-installation-reviews .rv64-review { min-height: 542px; } }
-@media (min-width: 332px) and (max-width: 345px) { #gutter-installation-reviews .rv64-review { min-height: 514px; } }
-@media (min-width: 346px) and (max-width: 362px) { #gutter-installation-reviews .rv64-review { min-height: 487px; } }
-@media (min-width: 363px) and (max-width: 369px) { #gutter-installation-reviews .rv64-review { min-height: 466px; } }
-@media (min-width: 370px) and (max-width: 373px) { #gutter-installation-reviews .rv64-review { min-height: 460px; } }
-@media (min-width: 374px) and (max-width: 389px) { #gutter-installation-reviews .rv64-review { min-height: 438px; } }
-@media (min-width: 390px) and (max-width: 760px) { #gutter-installation-reviews .rv64-review { min-height: 426px; } }
+html #gutter-installation-reviews { padding-bottom: calc(var(--sec) - 36px); }
+html #gutter-installation-reviews .rv64-panel { padding-top: 0; padding-bottom: 0; background: none; }
+@media (max-width: 760px) { html #gutter-installation-reviews { padding-bottom: var(--sec); } }
+#gutter-installation-reviews { --rv-fade: clamp(24px, 6vw, 120px); --rv-edge: .45; }
+@media (min-width: 761px) {
+#gutter-installation-reviews .rv-lane {
+-webkit-mask-image: linear-gradient(90deg, rgb(0 0 0 / var(--rv-edge)) 0, #000 var(--rv-fade), #000 calc(100% - var(--rv-fade)), rgb(0 0 0 / var(--rv-edge)) 100%);
+mask-image: linear-gradient(90deg, rgb(0 0 0 / var(--rv-edge)) 0, #000 var(--rv-fade), #000 calc(100% - var(--rv-fade)), rgb(0 0 0 / var(--rv-edge)) 100%); }
+}
+#gutter-installation-reviews .rv64-card:nth-child(odd) .rv64-review .stars.stars { color: var(--focus, #3951A5); }
+#gutter-installation-reviews .rv64-card:nth-child(even) .rv64-review .stars.stars { color: var(--green, #54B445); }
+html #gutter-installation-reviews .rv64-review.rv64-review { background: linear-gradient(180deg, transparent 30%, color-mix(in srgb, var(--heading) 9%, transparent) 100%), #FFFFFF; box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--heading) 10%, transparent), 0 1px 1px color-mix(in srgb, var(--heading) 14%, transparent), 0 10px 18px -8px rgb(var(--shadow) / .34); }
+html #gutter-installation-reviews .rv64-review.rv64-review::after { background: linear-gradient(to bottom, color-mix(in srgb, var(--heading) 8%, transparent) 0%, color-mix(in srgb, var(--heading) 14%, transparent) 60%, color-mix(in srgb, var(--heading) 30%, transparent) 100%); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { html #gutter-installation-reviews .rv64-review.rv64-review:hover { box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--heading) 10%, transparent), 0 1px 1px color-mix(in srgb, var(--heading) 14%, transparent), 0 10px 18px -8px rgb(var(--shadow) / .34), 0 2px 16px color-mix(in srgb, var(--heading) 16%, transparent); } }
+html #gutter-installation-reviews .rv64-name { font-weight: 600; }
+html #gutter-installation-reviews .rv64-comma { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html #gutter-installation-reviews .rv64-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; }
+html #gutter-installation-reviews .rv64-src { margin-left: auto; }
+#gutter-installation-reviews .rv64-g { display: inline-block; flex: none; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; }
+@media (max-width: 331px) { #gutter-installation-reviews .rv64-review { min-height: 546px; } }
+@media (min-width: 332px) and (max-width: 345px) { #gutter-installation-reviews .rv64-review { min-height: 518px; } }
+@media (min-width: 346px) and (max-width: 369px) { #gutter-installation-reviews .rv64-review { min-height: 491px; } }
+@media (min-width: 370px) and (max-width: 373px) { #gutter-installation-reviews .rv64-review { min-height: 464px; } }
+@media (min-width: 374px) and (max-width: 374px) { #gutter-installation-reviews .rv64-review { min-height: 457px; } }
+@media (min-width: 375px) and (max-width: 389px) { #gutter-installation-reviews .rv64-review { min-height: 438px; } }
+@media (min-width: 390px) and (max-width: 760px) { #gutter-installation-reviews .rv64-review { min-height: 430px; } }
 @media (min-width: 761px) and (max-width: 1217px) { #gutter-installation-reviews .rv64-review { min-height: 421px; } }
 @media (min-width: 1218px) and (max-width: 1411px) { #gutter-installation-reviews .rv64-review { min-height: 391px; } }
 @media (min-width: 1412px) { #gutter-installation-reviews .rv64-review { min-height: 361px; } }
