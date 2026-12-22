@@ -133,6 +133,9 @@ html .sh.sh--noform .sh-cta .btn:not(.hx-jump){display: inline-flex !important;}
 @media (max-width:760px){#gutter-installation-hero .sh-panel{background-image:url(/s/gutter-installation-hero/img/sky-p.webp)}}
 body { min-height: calc(100vh + 1px); }
 @media (min-width: 761px) {
+.sh .sh-panel { height: max(calc(560px + var(--sky)), calc(min(calc(100svh - 2 * var(--hero-in)), calc((min(100vw, 1704px) - 24px) * 2 / 3 + var(--sky))) * 0.88)); }
+}
+@media (min-width: 761px) {
 .sh .sh-stage { --Z: 1.08; --L: clamp(0px, calc(66.667cqw * var(--Z) + var(--sky) - 100svh + 2 * var(--hero-in, 12px)), 150px);
 top: calc(var(--sky) - var(--L)); right: auto; left: calc(50% - 50% * var(--Z)); width: calc(100% * var(--Z)); }
 }

@@ -145,3 +145,26 @@ html #home-why-premier .rv64-comma { position: absolute; width: 1px; height: 1px
 html #home-why-premier .rv64-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; }
 html #home-why-premier .rv64-src { margin-left: auto; }
 #home-why-premier .rv64-g { display: inline-block; flex: none; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; }
+#home-why-premier { --rvp-edge: max(12px, (100vw - 1680px) / 2); --rvp-ink: 22 33 58; --rv-in: calc(var(--edge) - var(--rvp-edge)); --rv-edge: 0; }
+@media (max-width: 760px) { #home-why-premier { --rvp-edge: 8px; --rv-in: calc(var(--edge) - 8px); } }
+html #home-why-premier.rvp { padding-bottom: var(--sec); }
+html #home-why-premier .rv64-panel.rv64-panel { position: relative; isolation: isolate; overflow: hidden; margin-inline: var(--rvp-edge);
+border-radius: var(--r-panel, 12px); background: var(--heading);
+padding: clamp(48px, 4.5vw, 64px) var(--rv-in) calc(clamp(48px, 4.5vw, 64px) - 36px); }
+@media (max-width: 760px) { html #home-why-premier .rv64-panel.rv64-panel { padding-block: 40px 32px; } }
+#home-why-premier .rvp-photo { position: absolute; inset: 0; z-index: -2; display: block; width: 100%; height: 100%;
+object-fit: cover; object-position: 50% 30%; }
+#home-why-premier .rv64-panel::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+background: linear-gradient(to bottom, rgb(var(--rvp-ink) / .74) 0, rgb(var(--rvp-ink) / .64) 34%, rgb(var(--rvp-ink) / .5) 60%, rgb(var(--rvp-ink) / .66) 100%); }
+html #home-why-premier .hr-head h2 { color: var(--on-dark, #FFFFFF); }
+html #home-why-premier .hr-head .sec-lede { color: var(--on-dark-muted, #CBD5EC); }
+html #home-why-premier .rv64-row:focus-visible { box-shadow: inset 0 0 0 3px var(--focus-dark, #54B445); }
+html #home-why-premier .rv-lane { -webkit-mask-image: none; mask-image: none; }
+html #home-why-premier .rv64-card:nth-child(n) .rv64-review .stars.stars.stars { color: var(--focus, #3951A5); }
+@media (max-width: 760px) {
+html #home-why-premier .rv64-last { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+html #home-why-premier .rv64-name[data-ini]::after { content: attr(data-ini); content: attr(data-ini) / ""; }
+html #home-why-premier .rv64-rail { background: rgb(255 255 255 / .24); }
+html #home-why-premier .rv64-rail > span { background: #FFFFFF; }
+}

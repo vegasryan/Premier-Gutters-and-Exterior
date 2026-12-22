@@ -145,13 +145,35 @@ html #window-replacement-reviews .rv64-comma { position: absolute; width: 1px; h
 html #window-replacement-reviews .rv64-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; }
 html #window-replacement-reviews .rv64-src { margin-left: auto; }
 #window-replacement-reviews .rv64-g { display: inline-block; flex: none; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; }
+#window-replacement-reviews { --rvp-edge: max(12px, (100vw - 1680px) / 2); --rvp-ink: 22 33 58; --rv-in: calc(var(--edge) - var(--rvp-edge)); --rv-edge: 0; }
+@media (max-width: 760px) { #window-replacement-reviews { --rvp-edge: 8px; --rv-in: calc(var(--edge) - 8px); } }
+html #window-replacement-reviews.rvp { padding-bottom: var(--sec); }
+html #window-replacement-reviews .rv64-panel.rv64-panel { position: relative; isolation: isolate; overflow: hidden; margin-inline: var(--rvp-edge);
+border-radius: var(--r-panel, 12px); background: var(--heading);
+padding: clamp(48px, 4.5vw, 64px) var(--rv-in) calc(clamp(48px, 4.5vw, 64px) - 36px); }
+@media (max-width: 760px) { html #window-replacement-reviews .rv64-panel.rv64-panel { padding-block: 40px 32px; } }
+#window-replacement-reviews .rvp-photo { position: absolute; inset: 0; z-index: -2; display: block; width: 100%; height: 100%;
+object-fit: cover; object-position: 50% 30%; }
+#window-replacement-reviews .rv64-panel::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+background: linear-gradient(to bottom, rgb(var(--rvp-ink) / .74) 0, rgb(var(--rvp-ink) / .64) 34%, rgb(var(--rvp-ink) / .5) 60%, rgb(var(--rvp-ink) / .66) 100%); }
+html #window-replacement-reviews .hr-head h2 { color: var(--on-dark, #FFFFFF); }
+html #window-replacement-reviews .hr-head .sec-lede { color: var(--on-dark-muted, #CBD5EC); }
+html #window-replacement-reviews .rv64-row:focus-visible { box-shadow: inset 0 0 0 3px var(--focus-dark, #54B445); }
+html #window-replacement-reviews .rv-lane { -webkit-mask-image: none; mask-image: none; }
+html #window-replacement-reviews .rv64-card:nth-child(n) .rv64-review .stars.stars.stars { color: var(--focus, #3951A5); }
+@media (max-width: 760px) {
+html #window-replacement-reviews .rv64-last { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+html #window-replacement-reviews .rv64-name[data-ini]::after { content: attr(data-ini); content: attr(data-ini) / ""; }
+html #window-replacement-reviews .rv64-rail { background: rgb(255 255 255 / .24); }
+html #window-replacement-reviews .rv64-rail > span { background: #FFFFFF; }
+}
 @media (max-width: 331px) { #window-replacement-reviews .rv64-review { min-height: 546px; } }
 @media (min-width: 332px) and (max-width: 345px) { #window-replacement-reviews .rv64-review { min-height: 518px; } }
-@media (min-width: 346px) and (max-width: 369px) { #window-replacement-reviews .rv64-review { min-height: 491px; } }
-@media (min-width: 370px) and (max-width: 373px) { #window-replacement-reviews .rv64-review { min-height: 464px; } }
-@media (min-width: 374px) and (max-width: 374px) { #window-replacement-reviews .rv64-review { min-height: 457px; } }
-@media (min-width: 375px) and (max-width: 389px) { #window-replacement-reviews .rv64-review { min-height: 438px; } }
-@media (min-width: 390px) and (max-width: 760px) { #window-replacement-reviews .rv64-review { min-height: 430px; } }
-@media (min-width: 761px) and (max-width: 1217px) { #window-replacement-reviews .rv64-review { min-height: 421px; } }
-@media (min-width: 1218px) and (max-width: 1411px) { #window-replacement-reviews .rv64-review { min-height: 391px; } }
-@media (min-width: 1412px) { #window-replacement-reviews .rv64-review { min-height: 361px; } }
+@media (min-width: 346px) and (max-width: 359px) { #window-replacement-reviews .rv64-review { min-height: 491px; } }
+@media (min-width: 360px) and (max-width: 369px) { #window-replacement-reviews .rv64-review { min-height: 466px; } }
+@media (min-width: 370px) and (max-width: 389px) { #window-replacement-reviews .rv64-review { min-height: 438px; } }
+@media (min-width: 390px) and (max-width: 760px) { #window-replacement-reviews .rv64-review { min-height: 411px; } }
+@media (min-width: 761px) and (max-width: 1281px) { #window-replacement-reviews .rv64-review { min-height: 421px; } }
+@media (min-width: 1282px) and (max-width: 1475px) { #window-replacement-reviews .rv64-review { min-height: 391px; } }
+@media (min-width: 1476px) { #window-replacement-reviews .rv64-review { min-height: 361px; } }
